@@ -3,10 +3,10 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-**Pronóstico meteorológico de alta resolución sobre Argentina con el modelo WRF-SMN**
+**Pronóstico meteorológico de alta resolución sobre Argentina con el modelo WRF**
 ====
 
-Desde abril de 2022 el Servicio Meteorológico Nacional de Argentina (|SMN-Arg|) inició una nueva etapa en la disponibilización de sus pronósticos numéricos producidos con el modelo WRF-SMN. Gracias a su nueva política de datos establecida en febrero de este año y al apoyo de Amazon Web Services (AWS), con su programa Open Data Sponsorship Program, el SMN-Arg pone a disposición de los usuarios interesados los pronósticos de un número importante de variables meteorológicas de superficie inicializados a las 00, 06, 12 y 18 UTC. 
+Desde abril de 2022 el Servicio Meteorológico Nacional de Argentina (|SMN-Arg|) inició una nueva etapa en la disponibilización de sus pronósticos numéricos producidos por la componente determinística del Sistema de Asimilación de Datos y Pronóstico numérico del SMN (SAP.SMN-DET). Gracias a su nueva política de datos establecida en febrero de este año y al apoyo de Amazon Web Services (AWS), con su programa Open Data Sponsorship Program, el SMN-Arg pone a disposición de los usuarios interesados los pronósticos de un número importante de variables meteorológicas de superficie inicializados a las 00, 06, 12 y 18 UTC. 
 
 .. |SMN-Arg| raw:: html
 
